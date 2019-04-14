@@ -2,8 +2,15 @@
 Functions that deal with VMWare Alarms.
 
 # Functions
-<br/><br/>
+##### Table of Contents  
+[Get-VMWareAlarm](#Get-VMWareAlarm)  
+[Emphasis](#emphasis)  
+   
 
+
+
+<br/><br/>
+<a name="Get-VMWareAlarm"/>
 ### Get-VMWareAlarm   
 ***
   

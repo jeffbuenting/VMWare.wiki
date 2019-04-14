@@ -4,7 +4,8 @@ Functions that deal with VMWare Alarms.
 # Functions
 
 ### Get-VMWareAlarm   
-   
+***
+  
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves alarms assigned to VMWare objects.
 
@@ -34,6 +35,8 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-vmwareAlarm -vmwareobject (get-folder datacenters)`
 
 
+
+
 ### Copy-VMWareAlarm       
 ***
 
@@ -46,7 +49,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once copied, the alarm can then be customized.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Alarm_  
-        Alarm object to be copied
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alarm object to be copied
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _To_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Destination where the alarm should be copied
@@ -59,5 +62,5 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;**.Links**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2010/02/20/alarms-moving-them-around/#more-1799
 
-&nbsp;&nbsp;&nbsp;&nbsp;.NOTES  
+&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES ** 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I modified LUCD's function.  Credit goes to him for the original. (See Link)

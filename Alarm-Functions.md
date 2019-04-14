@@ -1,4 +1,3 @@
-<a name="Top"/>  
 # Overview 
 Functions that deal with VMWare Alarms.
 
@@ -39,7 +38,8 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve all from the Datacenters Parent (root)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-vmwareAlarm -vmwareobject (get-folder datacenters)`  
-[Back to Top](#Top) 
+
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)
 <br/><br/>
 ### Copy-VMWareAlarm       
 ***
@@ -67,4 +67,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2010/02/20/alarms-moving-them-around/#more-1799
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.NOTES ** 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I modified LUCD's function.  Credit goes to him for the original. (See Link)  [Back to Top](#Top)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I modified LUCD's function.  Credit goes to him for the original. (See Link)  
+
+
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)

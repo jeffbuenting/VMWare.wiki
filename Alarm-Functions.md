@@ -1,4 +1,4 @@
-### Overview 
+## Overview 
 Functions that deal with VMWare Alarms.
 
 ### Get-VMWareAlarm   

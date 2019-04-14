@@ -2,7 +2,7 @@ Functions that deal with VMWare Alarms.
 
 ### Get-VMWareAlarm   
    
-    **.SYNOPSIS**   
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves alarms assigned to VMWare objects.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**   

@@ -2,6 +2,7 @@
 Functions that deal with VMWare Alarms.
 
 # Functions
+<br/><br/>
 
 ### Get-VMWareAlarm   
 ***
@@ -34,9 +35,7 @@ Functions that deal with VMWare Alarms.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-vmwareAlarm -vmwareobject (get-folder datacenters)`
 
-
-
-
+<br/><br/>
 ### Copy-VMWareAlarm       
 ***
 

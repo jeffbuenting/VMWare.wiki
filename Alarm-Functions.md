@@ -47,7 +47,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copy an Alarm to a different VMWare Object.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION ** 
+&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION** 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To make custom changes to an alarm for a specific object, the alarm needs to be created on that object.  This function will copy the alarm, meaning it doesn't have to be manually created.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once copied, the alarm can then be customized.

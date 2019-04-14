@@ -2,30 +2,30 @@ Functions that deal with VMWare Alarms.
 
 ### Get-VMWareAlarm   
    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves alarms assigned to VMWare objects.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMWare objects like datastores, clusters, VMs can all have alarms associated with them.  Get-VMWareAlarm will retrieve the alarm with the specified object.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VMWareObject_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VMWareObject_   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vmware object that can have alarms assign.  Specify this to return the alarms assigned. 
 
-        valid are objects of type Datastore, Folder,Datacenter
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Valid are objects of type Datastore, Folder,Datacenter
 
-    **.PARAMETER** _Name_
-        Name of the alarm to retrieve.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Name_   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name of the alarm to retrieve.
 
-    **.PARAMETER** _ID_
-        Alarm ID
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _ID_   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alarm ID
 
-    **.EXAMPLE**
-        Retrieve the datacenter alarm with ID alarm-301
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve the datacenter alarm with ID alarm-301
 
-        `Get-VMWareAlarm -Level Datacenters -ID 'alarm-301'`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-VMWareAlarm -Level Datacenters -ID 'alarm-301'`
 
-    **.EXAMPLE**
-        Retrieve all from the Datacenters Parent (root)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve all from the Datacenters Parent (root)
 
-        `Get-vmwarealarm -vmwareobject (get-folder datacenters)`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-vmwarealarm -vmwareobject (get-folder datacenters)`
        

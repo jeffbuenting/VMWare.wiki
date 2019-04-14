@@ -1,13 +1,11 @@
+<a name="Top"/>
 # Overview 
 Functions that deal with VMWare Alarms.
 
-# Functions
-##### Table of Contents  
+# Functions 
 [Get-VMWareAlarm](#Get-VMWareAlarm)  
-[Emphasis](#emphasis)  
+[Copy-VMWareAlarm](#Copy-VMWareAlarm)  
    
-
-
 
 <br/><br/>
 <a name="Get-VMWareAlarm"/>
@@ -41,7 +39,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve all from the Datacenters Parent (root)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-vmwareAlarm -vmwareobject (get-folder datacenters)`
-
+[Back to TOp](#Top) 
 <br/><br/>
 ### Copy-VMWareAlarm       
 ***

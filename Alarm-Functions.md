@@ -2,8 +2,8 @@ Functions that deal with VMWare Alarms.
 
 ### Get-VMWareAlarm   
    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves alarms assigned to VMWare objects.
+    **.SYNOPSIS**   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves alarms assigned to VMWare objects.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMWare objects like datastores, clusters, VMs can all have alarms associated with them.  Get-VMWareAlarm will retrieve the alarm with the specified object.

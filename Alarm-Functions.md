@@ -49,7 +49,8 @@ Functions that deal with VMWare Alarms.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION** 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To make custom changes to an alarm for a specific object, the alarm needs to 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;be created on that object.  This function will copy the alarm, meaning it doesn't have to be manually created.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;be created on that object.  This function will copy the alarm, meaning it doesn't have to be 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;manually created.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Once copied, the alarm can then be customized.
 
@@ -67,7 +68,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;**.Links**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2010/02/20/alarms-moving-them-around/#more-1799
 
-&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES ** 
+&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I modified LUCD's function.  Credit goes to him for the original. (See Link)  
 
 

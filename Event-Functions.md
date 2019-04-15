@@ -19,7 +19,8 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;improved, compered to the original Get-VIEvent cmdlet. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed the made some changes to the script to add errro handling, default parameters and streamline some of the event filters.  I also changed the name to match my module.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed the made some changes to the script to add errro handling, default parameters and 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;streamline some of the event filters.  I also changed the name to match my module.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;But most if not all credit to Luc Dekens.
         
 
@@ -57,7 +58,7 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _FullMessage_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A switch indicating if the full message shall be compiled.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This switch can improve the execution speed if the full   
- nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message is not needed.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;message is not needed.   
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _EventMax_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Max number of events to recieve.

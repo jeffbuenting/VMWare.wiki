@@ -20,7 +20,7 @@ Functions that deal with VMWare Alarms.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed the made some changes to the script to add errro handling, default parameters and 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;streamline some of the event filters.  I also changed the name to match my module.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;streamline some of the event filters.  I also changed the name to match my module.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;But most if not all credit to Luc Dekens.
         
 
@@ -33,11 +33,11 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This parameter limits the returned events to those  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;specified on this parameter. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Start_  
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Start_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The start date of the events to retrieve   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Defaults to one day ago. ( -1 )
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Finish_  
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Finish_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The end date of the events to retrieve.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Defaults to current date/time. 
 

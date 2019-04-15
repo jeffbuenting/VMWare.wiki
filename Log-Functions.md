@@ -15,7 +15,8 @@ Functions that deal with VMWare Logs.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves a list of existing log files on an ESX host.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This function is used to obtain a list of log files located in the default location of a VMWare ESX server (/var/log/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This function is used to obtain a list of log files located in the default location of a VMWare 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ESX server (/var/log/)
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _SSHSession_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SSHSession object created with POSH SSH New-SSHSession

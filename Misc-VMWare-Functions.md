@@ -38,12 +38,12 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns the vMotion/svMotion history    
     
-&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION **  
+&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function will return information on all
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the vMotions and svMotions that occurred over a specific
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;interval for a defined number of virtual machines 
     
-&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES **   
+&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed this script quite a bit.  Removed all of the formatting.  I felt it should return the same type of object as the Get-VMWareEvent did.  I also changed the date parameters to again
         match up with the Get-VMWareEvent.
           
@@ -74,7 +74,7 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PS> Get-Datacenter -Name $dcName | Get-MotionHistory`
 
-&nbsp;&nbsp;&nbsp;&nbsp;.LINK
+&nbsp;&nbsp;&nbsp;&nbsp;**.LINK**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2013/03/31/get-the-vmotionsvmotion-history/
 
 

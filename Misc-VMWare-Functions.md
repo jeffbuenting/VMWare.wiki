@@ -62,7 +62,7 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Defaults to current date/time. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Recurse_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A switch indicating if the events for the children of
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A switch indicating if the events for the children of  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the Entity will also be returned 
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  

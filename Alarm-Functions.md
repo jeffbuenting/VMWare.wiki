@@ -63,7 +63,8 @@ Functions that deal with VMWare Alarms.
 &nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Copies the Alarm-301 to all Datastore objects
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-VMWareAlarm -Level Datacenters -ID 'alarm-301' | Copy-VMWareAlarm -To (Get-Datastore) -Verbose`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-VMWareAlarm -Level Datacenters -ID 'alarm-301' | Copy-VMWareAlarm -To (Get-Datastore) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Verbose`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Links**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2010/02/20/alarms-moving-them-around/#more-1799

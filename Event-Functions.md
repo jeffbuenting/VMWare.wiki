@@ -2,8 +2,7 @@
 Functions that deal with VMWare Alarms.
 
 # Functions 
-[Get-VMWareEvent](#Get-VMWareEvent)  
-[Copy-VMWareAlarm](#Copy-VMWareAlarm)  
+[Get-VMWareEvent](#Get-VMWareEvent)    
    
 
 <br/><br/>

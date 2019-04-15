@@ -1,5 +1,5 @@
 # Overview 
-Functions that deal with VMWare Alarms.
+Functions that deal with VMWare Events.
 
 # Functions 
 [Get-VMWareEvent](#Get-VMWareEvent)    

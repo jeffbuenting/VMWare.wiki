@@ -39,8 +39,8 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Returns the vMotion/svMotion history    
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function will return information on all
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the vMotions and svMotions that occurred over a specific
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function will return information on all  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the vMotions and svMotions that occurred over a specific  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;interval for a defined number of virtual machines 
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**   
@@ -48,17 +48,17 @@ Miscellaneous VMWare Functions.
         match up with the Get-VMWareEvent.
           
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Entity_
-&nbsp;&nbsp;&nbsp;&nbsp;The vSphere entity. This can be one more virtual machines,
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or it can be a vSphere container. If the parameter is a
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;container, the function will return the history for all the
+&nbsp;&nbsp;&nbsp;&nbsp;The vSphere entity. This can be one more virtual machines,  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or it can be a vSphere container. If the parameter is a  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;container, the function will return the history for all the  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;virtual machines in that container. 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Start_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The start date of the events to retrieve 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The start date of the events to retrieve   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Defaults to one day ago. ( -1 )
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Finish_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The end date of the events to retrieve.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The end date of the events to retrieve.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Defaults to current date/time. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Recurse_  

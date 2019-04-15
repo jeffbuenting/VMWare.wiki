@@ -32,7 +32,7 @@ Functions that deal with VMWare Logs.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Requires POSH SSH
 
 
-[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Log-Functions)
 
 <br/><br/>
 <a name="Get-VMWareHostLog"/>
@@ -61,4 +61,4 @@ Functions that deal with VMWare Logs.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Requires POSH SSH
 
 
-[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Log-Functions)

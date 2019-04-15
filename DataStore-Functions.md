@@ -3,7 +3,6 @@ Functions that deal with VMWare Datastores.
 
 # Functions 
 [Get-VMWareOrphanedFile](#Get-VMWareOrphanedFile)  
-[Copy-VMWareAlarm](#Copy-VMWareAlarm)  
    
 
 <br/><br/>
@@ -36,6 +35,6 @@ Functions that deal with VMWare Datastores.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Get-DataStore | Get-VMWareOrphanedFiles | group-object -Property datastore | foreach-object { New-object PSObject -Property @{ datastore=$_.name;Count=$_.count;Total=($_.group | measure-object -Property size -sum).sum/1TB} }`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Link**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;www.lucd.info/2016/09/13/orphaned-files-revisited/
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2016/09/13/orphaned-files-revisited/
 
 [Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)

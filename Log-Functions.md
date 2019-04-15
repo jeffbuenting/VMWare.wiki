@@ -24,8 +24,8 @@ Functions that deal with VMWare Logs.
 &nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List all logs on server $Server.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$SSH = New-SSHSession -ComputerName $Server -Credential $RootCred -AcceptKey 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-KeepAliveInterval 5`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$SSH = New-SSHSession -ComputerName $Server -Credential $RootCred -AcceptKey`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`-KeepAliveInterval 5 `  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$LogNames = Get-VMWareHostLogList -SSHSession $SSH`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Notes**  

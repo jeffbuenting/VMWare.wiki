@@ -47,7 +47,7 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed this script quite a bit.  Removed all of the formatting.  I felt it should return the same type of object as the Get-VMWareEvent did.  I also changed the date parameters to again
         match up with the Get-VMWareEvent.
           
-&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Entity_
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Entity_  
 &nbsp;&nbsp;&nbsp;&nbsp;The vSphere entity. This can be one more virtual machines,  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or it can be a vSphere container. If the parameter is a  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;container, the function will return the history for all the  

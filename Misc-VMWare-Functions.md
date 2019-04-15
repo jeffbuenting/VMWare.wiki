@@ -44,7 +44,8 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;interval for a defined number of virtual machines 
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed this script quite a bit.  Removed all of the formatting.  I felt it should return the same type of object as the Get-VMWareEvent did.  I also changed the date parameters to again
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I changed this script quite a bit.  Removed all of the formatting.  I felt it should return the same 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type of object as the Get-VMWareEvent did.  I also changed the date parameters to again
         match up with the Get-VMWareEvent.
           
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Entity_  

@@ -29,4 +29,4 @@ Miscellaneous VMWare Functions.
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2009/12/18/events-part-3-auditing-vm-device-changes/
 
-[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Misc-Functions)
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Misc-VMWare-Functions)

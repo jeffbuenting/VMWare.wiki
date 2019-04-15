@@ -71,4 +71,4 @@ Functions that deal with VMWare Events.
 &nbsp;&nbsp;&nbsp;&nbsp;**.LINK**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2013/03/31/get-the-vmotionsvmotion-history/
 
-[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Event-Functions)

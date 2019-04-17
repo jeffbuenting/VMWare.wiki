@@ -68,7 +68,7 @@ Functions that deal with VMWare Logs.
 
 <br/><br/>
 <a name="Get-VMWareVMLog"/>
-Get-VMWareVMLog
+### Get-VMWareVMLog
 ***
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
@@ -99,7 +99,7 @@ Get-VMWareVMLog
 
 <br/><br/>
 <a name="Test-VMWareHostConnection"/>
-Test-VMWareHostConnection
+### Test-VMWareHostConnection
 ***
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  

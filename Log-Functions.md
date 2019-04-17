@@ -4,7 +4,8 @@ Functions that deal with VMWare Logs.
 # Functions 
 [Get-VMWareHostLogList](#Get-VMWareHostLogList)  
 [Get-VMWareHostLog](#Get-VMWareHostLog)   
-[Get-VMWareVMLog](#Get-VMWareVMLog) 
+[Get-VMWareVMLog](#Get-VMWareVMLog)  
+[Test-VMWareHostConnection](#Test-VMWareHostConnection)  
    
 
 <br/><br/>
@@ -93,5 +94,45 @@ Get-VMWareVMLog
 &nbsp;&nbsp;&nbsp;&nbsp;**.LINKS**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2011/02/27/virtual-machine-logging/
 
+
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Log-Functions)
+
+<br/><br/>
+<a name="Test-VMWareHostConnection"/>
+Test-VMWareHostConnection
+***
+
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS **  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMKping or ping via ESXCLI
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I got tired of doing this manually so I created this function to  build and do it for me. It will ping using either ESXCLI or VMKPing via SSH.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VMHost_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IP of the host to ping from.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _IPAddress_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IP of the destination that is being pinged.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _SSH_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SSH Session object for the VMHost.  Obtained with using New-SSHSession from Posh-SSH.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VMKernelPort_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMKernel Interface the ping will be sent out.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Count_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Number of pings.
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ping by SSH into Host.  
+        
+        $RootCred = get-credential
+        $SSH = New-SSHSession -ComputerName $Server -Credential $RootCred -AcceptKey -KeepAliveInterval 5
+        $Result = Test-vmwarehostconnection -SSH $SSH -IPAddress 192.168.1.85 -VMKernelPort vmk3 -Verbose
+        $Result.output
+        Remove-SSHSession $SSH
+    
+&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Requires the POSH SSH Module
 
 [Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Log-Functions)

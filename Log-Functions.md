@@ -102,11 +102,12 @@ Get-VMWareVMLog
 Test-VMWareHostConnection
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS **  
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMKping or ping via ESXCLI
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I got tired of doing this manually so I created this function to  build and do it for me. It will ping using either ESXCLI or VMKPing via SSH.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I got tired of doing this manually so I created this function to  build and do it for me. It will ping 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;using either ESXCLI or VMKPing via SSH.
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VMHost_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IP of the host to ping from.
@@ -132,7 +133,7 @@ Test-VMWareHostConnection
         $Result.output
         Remove-SSHSession $SSH
     
-&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**
+&nbsp;&nbsp;&nbsp;&nbsp;**.NOTES**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Requires the POSH SSH Module
 
 [Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Log-Functions)

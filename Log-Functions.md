@@ -73,19 +73,20 @@ Get-VMWareVMLog
 &nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve the virtual machine logs
     
-&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**
+&nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The function retrieves the logs from one or more virtual machines and stores them in a local folder
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _VM_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The virtual machine(s) for which you want to retrieve the logs.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.PARAMETER** _Path_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The folderpath where the virtual machines logs will be stored. The function creates a folder with the name of the virtual machine in the specified path.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The folderpath where the virtual machines logs will be stored. The function creates a folder with 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the name of the virtual machine in the specified path.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**
+&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PS> Get-VMLog -VM $vm -Path "C:\VMLogs"`
     
-&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**
+&nbsp;&nbsp;&nbsp;&nbsp;**.EXAMPLE**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`PS> Get-VM | Get-VMLog -Path "C:\VMLogs"`
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.LINKS**

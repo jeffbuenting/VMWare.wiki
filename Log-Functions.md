@@ -70,7 +70,7 @@ Functions that deal with VMWare Logs.
 Get-VMWareVMLog
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieve the virtual machine logs
     
 &nbsp;&nbsp;&nbsp;&nbsp;**.DESCRIPTION**  

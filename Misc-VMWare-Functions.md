@@ -25,6 +25,7 @@ Return all ramdisk info for all vmware hosts.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get-VMHost | Get-VMWARERamDisk
 
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Misc-VMWare-Functions)
 
 <br/><br/>
 <a name="Get-VMWareVMReconfiguration"/>

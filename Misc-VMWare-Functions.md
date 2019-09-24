@@ -2,8 +2,13 @@
 Miscellaneous VMWare Functions.
 
 # Functions 
+[Get-VMWareRAMDisk](#Get-VMWareRAMDisk)
 [Get-VMWareVMReconfiguration](#Get-VMWareVMReconfiguration)    
 [Get-VMWareMotionHistory](#Get-VMWareMotionHistory)   
+
+<br/><br/>
+<a name="Get-VMWareRAMDisk"/>
+### Get-VMWareRAMDisk
 
 <br/><br/>
 <a name="Get-VMWareVMReconfiguration"/>

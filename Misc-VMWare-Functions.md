@@ -14,7 +14,8 @@ Miscellaneous VMWare Functions.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves information about the Ramdisk on a VMWARE ESXi host.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Description**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use this function to gather information about the RAMdisks that are on a VMWare ESXi host.  This information is helpful for troubleshooting.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use this function to gather information about the RAMdisks that are on a VMWare ESXi host.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This information is helpful for troubleshooting.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Parameter** _VMHost_  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMWare Host object.  Use Get-VMHost to obtain this information.

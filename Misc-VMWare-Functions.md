@@ -22,7 +22,8 @@ Miscellaneous VMWare Functions.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Example**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List changes in the month of November for the following vm: Server01
-Return all ramdisk info for all vmware hosts.
+Return all ramdisk info 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for all vmware hosts.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get-VMHost | Get-VMWARERamDisk
 

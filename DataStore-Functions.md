@@ -3,7 +3,8 @@ Functions that deal with VMWare Datastores.
 
 # Functions 
 [Get-VMWareOrphanedFile](#Get-VMWareOrphanedFile)  
-   
+[Get-VMWareDataStoreSIOC(#Get-VMWareDataStoreSIOC)   
+[Get-VMWareDataStoreSIOC(#Get-VMWareDataStoreSIOC)   
 
 <br/><br/>
 <a name="Get-VMWareOrphanedFile"/>
@@ -36,5 +37,23 @@ Functions that deal with VMWare Datastores.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**.Link**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://www.lucd.info/2016/09/13/orphaned-files-revisited/
+
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)
+
+<br/><br/>
+<a name="Get-VMWareDataStoreSIOC"/>
+### Get-VMWareDataStoreSIOC   
+***
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
+&nbsp;&nbsp;&nbsp;&nbsp;Returns on object with SIOC information from a VMWare Datastore.   
+
+[Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)   
+
+<br/><br/>
+<a name="Set-VMWareDataStoreSIOC"/>
+### Set-VMWareDataStoreSIOC   
+***
+&nbsp;&nbsp;&nbsp;&nbsp;**.SYNOPSIS**  
+&nbsp;&nbsp;&nbsp;&nbsp;Makes changes to a datastores SIOC configuration  
 
 [Back to Top](https://github.com/jeffbuenting/VMWare/wiki/Alarm-Functions)

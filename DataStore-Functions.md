@@ -2,7 +2,7 @@
 Functions that deal with VMWare Datastores.
 
 # Functions 
-[Get-VMWareOrphanedFile](#Get-VMWareOrphanedFile)  
+[Get-VMWareOrphanedFile](#Get-VMWareOrphanedFile)   
 [Get-VMWareDataStoreSIOC(#Get-VMWareDataStoreSIOC)   
 [Get-VMWareDataStoreSIOC(#Get-VMWareDataStoreSIOC)   
 

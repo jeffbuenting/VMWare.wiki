@@ -2,13 +2,29 @@
 Miscellaneous VMWare Functions.
 
 # Functions 
-[Get-VMWareRAMDisk](#Get-VMWareRAMDisk)
+[Get-VMWareRAMDisk](#Get-VMWareRAMDisk)   
 [Get-VMWareVMReconfiguration](#Get-VMWareVMReconfiguration)    
 [Get-VMWareMotionHistory](#Get-VMWareMotionHistory)   
 
 <br/><br/>
 <a name="Get-VMWareRAMDisk"/>
-### Get-VMWareRAMDisk
+### Get-VMWareRAMDisk   
+***
+&nbsp;&nbsp;&nbsp;&nbsp;**.Synopsis**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieves information about the Ramdisk on a VMWARE ESXi host.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**.Description**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Use this function to gather information about the RAMdisks that are on a VMWare ESXi host.  This information is helpful for troubleshooting.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**.Parameter** _VMHost_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VMWare Host object.  Use Get-VMHost to obtain this information.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**.Example**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;List changes in the month of November for the following vm: Server01
+Return all ramdisk info for all vmware hosts.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get-VMHost | Get-VMWARERamDisk
+
 
 <br/><br/>
 <a name="Get-VMWareVMReconfiguration"/>
